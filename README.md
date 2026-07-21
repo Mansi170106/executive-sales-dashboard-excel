@@ -22,10 +22,6 @@ This project is an interactive Executive Sales Dashboard built using Microsoft E
 * Slicers
 * Excel formulas
 
-## Dashboard Preview
-
-![Dashboard](Dashboard.png)
-
 ## Key Insights
 
 * West region generated the highest sales.
